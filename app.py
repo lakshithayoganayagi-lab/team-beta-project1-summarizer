@@ -42,7 +42,7 @@ if st.button("Generate Notes & Quiz"):
             st.error("Sorry, indha video-ku captions illa / article scrape panna mudiyala. Vera link try pannu.")
         else:
             genai.configure(api_key=api_key)
-            model = genai.GenerativeModel("gemini-3.5-flash-lite")
+            model = genai.GenerativeModel("gemini-2.5-flash-lite")
             text = text[:30000]  # long video-ku limit
 
             with st.spinner("AI notes ready pandradhu..."):
